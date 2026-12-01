@@ -1,8 +1,8 @@
 <div align="center">
 
-# CARPEVION
+<img src="https://raw.githubusercontent.com/Carpevion/.github/main/profile/assets/logo-light-1600x480.svg" alt="Carpevion — Create. Play. Simplify." width="720" />
 
-### Imagine. Engineer. Evolve.
+### Create. Play. Simplify.
 
 Independent software development • Immersive technology • Digital innovation
 
@@ -36,11 +36,18 @@ Carpevion is an independent software development initiative focused on intuitive
 
 Unity · C# · Kotlin · Android · Flutter · Dart · Python · JavaScript · OpenXR · GitHub Actions
 
-## Explore our work
+## Featured public projects
 
-- [Carpevion website repository](https://github.com/Carpevion/carpevion.github.io)
-- [Carpevion indie games](https://github.com/Carpevion/carpevion-indie-game)
-- [All public repositories](https://github.com/orgs/Carpevion/repositories)
+| Project | Focus |
+| --- | --- |
+| [Official website](https://github.com/Carpevion/carpevion.github.io) | Brand and product information |
+| [Carpevion TV Launcher](https://github.com/Carpevion/carpevion-tv-launcher) | Android TV |
+| [Carpevion Malayalam TV](https://github.com/Carpevion/carpevion-malayalam-tv) | Entertainment |
+| [Carpevion System Care](https://github.com/Carpevion/carpevion-system-care) | Windows utilities |
+| [Carpevion MR Player](https://github.com/Carpevion/carpevion-mr-player) | Mixed reality |
+| [Carpevion Indie Game](https://github.com/Carpevion/carpevion-indie-game) | Game development |
+
+[Explore all public repositories](https://github.com/orgs/Carpevion/repositories)
 
 ## Collaboration
 
