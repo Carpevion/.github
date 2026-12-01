@@ -12,7 +12,7 @@ Independent software development • Immersive technology • Digital innovation
 
 ## About us
 
-Carpevion is an independent software development initiative focused on intuitive applications, immersive experiences and practical digital solutions.
+Carpevion is an independent software studio in Kerala, India, building innovative Android apps, immersive XR experiences, games, and digital tools.
 
 ## What we build
 
@@ -51,7 +51,7 @@ Unity · C# · Kotlin · Android · Flutter · Dart · Python · JavaScript · O
 
 ## Collaboration
 
-Constructive feedback, feature suggestions and contributions are welcome on projects that accept community involvement. Please follow the contribution and license terms of each repository.
+Constructive feedback, feature suggestions and contributions are welcome on projects that accept community involvement. Please follow the contribution and license terms of each repository. For studio-wide feedback and suggestions, visit [Carpevion Discussions](https://github.com/Carpevion/.github/discussions).
 
 ## Connect
 
