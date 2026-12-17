@@ -1,63 +1,65 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Carpevion/.github/main/profile/assets/logo-light-1600x480.svg" alt="Carpevion — Create. Play. Simplify." width="720" />
+<img src="https://raw.githubusercontent.com/Carpevion/.github/main/profile/assets/logo-light-1600x480.svg" alt="Carpevion — Create. Play. Simplify." width="680" />
 
-### Create. Play. Simplify.
+**Independent software studio · Kerala, India**
 
-Independent software development • Immersive technology • Digital innovation
+Apps, games, developer tools and immersive experiences.
 
-[Official Website](https://carpevion.in) · [Explore Repositories](https://github.com/orgs/Carpevion/repositories)
+[**Visit carpevion.in**](https://carpevion.in) · [Public repositories](https://github.com/orgs/Carpevion/repositories?type=public) · [Support](https://carpevion.in/support/)
 
 </div>
 
-## About us
+## About Carpevion
 
-Carpevion is an independent software studio in Kerala, India, building innovative Android apps, immersive XR experiences, games, and digital tools.
+Carpevion builds practical digital tools and explores interactive technology across Android, television, Windows, web and extended reality. Our approach emphasizes simple interfaces, accessibility, performance, privacy-conscious development and maintainable software.
 
-## What we build
+## Project portfolio
 
-| Area | Focus |
-| --- | --- |
-| Mobile & TV | Android and Android TV applications |
-| Immersive technology | AR, VR, MR and XR experiences |
-| Games | Indie games and interactive simulations |
-| Desktop | Windows utilities and productivity tools |
-| Multimedia | Media playback and entertainment |
-| AI & web | AI-powered applications, web experiences and developer tools |
+Explore the public source. Project descriptions reflect repository documentation; development previews and test builds are not necessarily production-ready releases.
 
-## Our development philosophy
+### Apps & everyday tools
 
-- Minimal, accessible and intuitive interfaces
-- Privacy-conscious architecture
-- Performance, reliability and maintainability
-- Continuous learning and innovation
+| Project | Description | Platform / stage |
+| --- | --- | --- |
+| [TV Launcher](https://github.com/Carpevion/carpevion-tv-launcher) | A remote-first Android TV and Google TV launcher with customizable layouts. | Android TV · Development |
+| [Malayalam TV](https://github.com/Carpevion/carpevion-malayalam-tv) | An Android TV interface for discovering supported Malayalam channels and provider links. | Android TV · Test build |
+| [EV Tracker](https://github.com/Carpevion/carpevion-ev) | An offline-first vehicle tracker for charging, trips, expenses and maintenance. | Flutter · Development |
+| [System Care](https://github.com/Carpevion/carpevion-system-care) | Windows workstation utilities for tool management and read-only diagnostics. | Windows · Development |
 
-## Technology stack
+### XR & developer tools
 
-Unity · C# · Kotlin · Android · Flutter · Dart · Python · JavaScript · OpenXR · GitHub Actions
+| Project | Description | Platform / stage |
+| --- | --- | --- |
+| [MR Player](https://github.com/Carpevion/carpevion-mr-player) | A mixed reality video player project for immersive content playback. | Mixed reality · Early project |
+| [Glass UI](https://github.com/Carpevion/carpevion-glass-ui) | A Unity UI package exploring frosted glass materials and interactive controls. | Unity · Source preview |
+| [Toolkit](https://github.com/Carpevion/carpevion-toolkit) | Modular Unity utilities for XR, project diagnostics, assets and editor workflows. | Unity · Source preview |
+| [Video](https://github.com/Carpevion/carpevion-video) | A Unity-based Android video player project. | Unity · Legacy project |
 
-## Featured public projects
+### Games & experiments
 
-| Project | Focus |
-| --- | --- |
-| [Official website](https://github.com/Carpevion/carpevion.github.io) | Brand and product information |
-| [Carpevion TV Launcher](https://github.com/Carpevion/carpevion-tv-launcher) | Android TV |
-| [Carpevion Malayalam TV](https://github.com/Carpevion/carpevion-malayalam-tv) | Entertainment |
-| [Carpevion System Care](https://github.com/Carpevion/carpevion-system-care) | Windows utilities |
-| [Carpevion MR Player](https://github.com/Carpevion/carpevion-mr-player) | Mixed reality |
-| [Carpevion Indie Game](https://github.com/Carpevion/carpevion-indie-game) | Game development |
+| Project | Description | Platform / stage |
+| --- | --- | --- |
+| [Indie Game](https://github.com/Carpevion/carpevion-indie-game) | A casual mini-game hub with ten mechanics in a playable prototype. | Unity · Prototype |
+| [Sky Hopper](https://github.com/Carpevion/carpevion-sky-hopper) | An experimental Unity arcade game. | Unity · Legacy project |
+| [Snakes & Ladders](https://github.com/Carpevion/Snake-And-Ladder) | A classic board game implementation built with Unity. | Unity · Legacy project |
+| [Labs Dashboard](https://github.com/Carpevion/carpevion-labs-dashboard) | An Angular Material dashboard template from Flatlogic. | AngularJS · Reference template |
 
-[Explore all public repositories](https://github.com/orgs/Carpevion/repositories)
 
-## Collaboration
+## Technology
 
-Constructive feedback, feature suggestions and contributions are welcome on projects that accept community involvement. Please follow the contribution and license terms of each repository. For studio-wide feedback and suggestions, visit [Carpevion Discussions](https://github.com/Carpevion/.github/discussions).
+Unity · C# · Kotlin · Java · Android · Flutter · Dart · .NET · JavaScript · OpenXR
 
-## Connect
+## Development & collaboration
 
-- Website: [carpevion.in](https://carpevion.in)
-- GitHub: [Carpevion](https://github.com/Carpevion)
+- Read the repository documentation for build instructions, compatibility and release status.
+- Follow each project's contributions and license terms; public source does not automatically imply an open-source license.
+- Report non-sensitive issues through the relevant repository or see [Support](https://carpevion.in/support/). Never post private information in public issues.
+
+## Links
+
+[Website](https://carpevion.in) · [Website source](https://github.com/Carpevion/carpevion.github.io) · [Privacy policy](https://carpevion.in/privacy/) · [Data deletion](https://carpevion.in/privacy/deletion/)
 
 ---
 
-© 2026 Carpevion
+<div align="center">© 2026 Carpevion</div>
