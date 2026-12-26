@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a reproducible product defect without sensitive data.
+title: "Bug: "
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: Describe the defect without posting secrets or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and version
+      description: Include OS, product version, hardware and relevant toolchain details.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence and workarounds
+      description: Remove credentials, account identifiers and private information.
+
